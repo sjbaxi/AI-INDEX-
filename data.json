@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T18:18:33.267596+00:00",
+  "generatedAt": "2026-12-30T10:24:23.446612+00:00",
   "index": {
     "baseDate": "2023-04-01",
     "baseValue": 1000.0,
-    "value": 1212.68,
-    "prevValue": 1197.82,
-    "changePct": 1.24
+    "value": 1182.08,
+    "prevValue": 1209.68,
+    "changePct": -2.28
   },
   "companyCount": 4,
   "failedCount": 0,
@@ -16,10 +16,10 @@
       "segment": "AI Infrastructure / HPC",
       "confidence": "borderline",
       "note": "Manufactures AI/HPC computing systems; often called India's only listed 'AI infrastructure pure-play', but the company's own AI-systems product segment was reported at ~43% of revenue (up from 15%) -- just under a clean majority by that narrow measure, though broader AI+HPC+cloud infra framing would exceed 50%.",
-      "price": 4129.6,
-      "prevClose": 4182.0,
-      "changePct": -1.25,
-      "marketCapCr": 23514.2,
+      "price": 3940.4,
+      "prevClose": 4129.3,
+      "changePct": -4.57,
+      "marketCapCr": 22436.9,
       "status": "ok"
     },
     {
@@ -28,10 +28,10 @@
       "segment": "AI / Analytics",
       "confidence": "high",
       "note": "IPO'd Feb 2026, widely reported as India's first pure-play AI listing; core business is AI/analytics consulting and products.",
-      "price": 851.5,
-      "prevClose": 802.15,
-      "changePct": 6.15,
-      "marketCapCr": 14642.8,
+      "price": 861.4,
+      "prevClose": 845.0,
+      "changePct": 1.94,
+      "marketCapCr": 14813.1,
       "status": "ok"
     },
     {
@@ -40,10 +40,10 @@
       "segment": "AI-first IT Services",
       "confidence": "borderline",
       "note": "Self-described 'AI-first' company; ~97% of revenue is from combined digital/cloud/AI-driven services, but that figure bundles AI with cloud and digital transformation rather than isolating AI alone.",
-      "price": 281.3,
-      "prevClose": 278.0,
-      "changePct": 1.19,
-      "marketCapCr": 4226.9,
+      "price": 279.35,
+      "prevClose": 281.3,
+      "changePct": -0.69,
+      "marketCapCr": 4197.6,
       "status": "ok"
     },
     {
@@ -52,10 +52,10 @@
       "segment": "AI / Data Analytics",
       "confidence": "borderline",
       "note": "Data analytics and consulting firm; company commentary (FY26) cited roughly half of revenue from AI projects -- near the 50% line, not a clean majority.",
-      "price": 174.84,
-      "prevClose": 176.6,
-      "changePct": -1.0,
-      "marketCapCr": 3617.9,
+      "price": 164.01,
+      "prevClose": 174.84,
+      "changePct": -6.19,
+      "marketCapCr": 3393.8,
       "status": "ok"
     }
   ]
